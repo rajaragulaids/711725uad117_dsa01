@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T08:07:57Z",
+  "generated_at": "2026-12-16T08:09:36Z",
   "installation_id": "672bb87b-9b89-4358-a761-138bcf4aa2d0",
   "integrity_flags": [],
-  "log_head_hash": "4c051ac8b7d4f03380857cd61754f39cde1842be7ace7ad2a366fa5aed09ae96",
-  "log_head_seq": 27,
-  "previous_commit": "e6117043f251dcb1747a0cf86044de88c3465a00",
-  "previous_snapshot_hash": "fd833d7e9977e2734c7f10e9ed26e4d871def4a398621e3a4cc6a80f9d19853f",
+  "log_head_hash": "9e329b9678a06c0b30f65941add7cd2e82626afb3c4ce8946330a1cebac70d84",
+  "log_head_seq": 29,
+  "previous_commit": "0a109bd8669d1a855126b49548231cb8d002c5f7",
+  "previous_snapshot_hash": "32d2896dbb698940f8f31271252a284834ef1d1b5b2d2a5828ebc62bbd2bde00",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "85b752cc-8810-40d5-8b7a-48c97b426df6",
+  "snapshot_id": "61cbcc76-15f2-445d-bef0-ad30454fb9e1",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -188,15 +188,21 @@
           },
           {
             "activity_id": "m2-fix-window",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-max-sum-k",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-pair-target",
@@ -241,7 +247,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 6,
+        "activities_passed": 8,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m2-pointers-window"
@@ -615,7 +621,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 124
+    "xp_total": 140
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
@@ -623,6 +629,8 @@
     "work/m1-big-o-hashing/m1-two-sum.py",
     "work/m1-big-o-hashing/m1-valid-anagram.py",
     "work/m2-pointers-window/m2-fix-palindrome.py",
+    "work/m2-pointers-window/m2-fix-window.py",
+    "work/m2-pointers-window/m2-max-sum-k.py",
     "work/m2-pointers-window/m2-valid-palindrome.py"
   ]
 }
